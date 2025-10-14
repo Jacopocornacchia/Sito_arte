@@ -17,7 +17,7 @@ def main():
         placeholder.markdown(f"<h1 style='text-align:center'>{i}</h1>", unsafe_allow_html=True)
         time.sleep(1)
 
-    placeholder.markdown("<h1 style='text-align:center'>Pronto!</h1>", unsafe_allow_html=True)
+    placeholder.markdown("<h1 style='text-align:center'>Forza Lazio</h1>", unsafe_allow_html=True)
 
     # Apri il file audio in modalità binaria
     with open("Audio_Marta.aac", "rb") as f:
