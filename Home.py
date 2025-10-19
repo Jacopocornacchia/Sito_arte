@@ -49,6 +49,14 @@ def main():
         margin: 0;
         overflow: hidden;    /* nasconde scrollbar verticale */
     }
+    
+    /* stile delle colonne interne */
+    .countdown-col {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;  /* centra verticalmente numeri e label */
+        align-items: center;      /* centra orizzontalmente numeri e label */
+    }
     /* Wrapper flessibile per centrare il contenuto verticale e orizzontale */
     .center-wrapper {
         display: flex;
@@ -56,7 +64,7 @@ def main():
         justify-content: center;  /* centra verticalmente in base al contenuto */
         align-items: center;      /* centra orizzontalmente */
         height: 100%;
-        padding: 2vw;
+        padding: 1vw;
         text-align: center;
     }
     
@@ -131,19 +139,20 @@ def main():
         a,b,c,d = st.columns (4)
 
         with a:
-            st.markdown("<div class='countdown-number'>{}</div><div class='countdown-label'>giorni</div>".format(days),
-                        unsafe_allow_html=True)
+            st.markdown(
+                f"<div class='countdown-col'><div class='countdown-number'>{days}</div><div class='countdown-label'>giorni</div></div>",
+                unsafe_allow_html=True)
         with b:
             st.markdown(
-                "<div class='countdown-number'>{:02d}</div><div class='countdown-label'>ore</div>".format(hours),
+                f"<div class='countdown-col'><div class='countdown-number'>{hours:02d}</div><div class='countdown-label'>ore</div></div>",
                 unsafe_allow_html=True)
         with c:
             st.markdown(
-                "<div class='countdown-number'>{:02d}</div><div class='countdown-label'>minuti</div>".format(minutes),
+                f"<div class='countdown-col'><div class='countdown-number'>{minutes:02d}</div><div class='countdown-label'>minuti</div></div>",
                 unsafe_allow_html=True)
         with d:
             st.markdown(
-                "<div class='countdown-number'>{:02d}</div><div class='countdown-label'>secondi</div>".format(seconds),
+                f"<div class='countdown-col'><div class='countdown-number'>{seconds:02d}</div><div class='countdown-label'>secondi</div></div>",
                 unsafe_allow_html=True)
 
         # with a:
