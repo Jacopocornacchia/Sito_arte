@@ -36,7 +36,8 @@ def main():
     <style>
     
     [data-testid="stAppViewContainer"] {     /* altezza viewport */
-        height: 100vh;
+        height: 100%;
+        min-height: 100vh;
         padding: 0;
         margin: 0;
         overflow: hidden;    /* nasconde scrollbar verticale */
@@ -72,7 +73,7 @@ def main():
     add_bg_from_local("Background_corto.png")
 
     # Imposta durata countdown in secondi
-    target_date = datetime(2025,10,19,16,10,50)
+    target_date = datetime(2025,10,19,18,10,50)
     now = datetime.now()
     remaining = target_date - now
     st_autorefresh(interval=1000)
