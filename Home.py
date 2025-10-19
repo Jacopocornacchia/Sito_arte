@@ -108,7 +108,7 @@ def main():
     add_bg_from_local("Background_corto.png")
 
     # Imposta durata countdown in secondi
-    target_date = datetime(2025,10,19,18,10,50)
+    target_date = datetime(2025,10,19,16,10,50)
     now = datetime.now()
     remaining = target_date - now
     st_autorefresh(interval=1000)
