@@ -56,8 +56,28 @@ def main():
         justify-content: center;  /* centra verticalmente in base al contenuto */
         align-items: center;      /* centra orizzontalmente */
         height: 100%;
+        padding: 2vw;
         text-align: center;
     }
+    
+        /* font numeri countdown responsivi */
+    .countdown-number {
+        font-size: clamp(24px, 10vw, 80px);
+        font-weight: bold;
+        color: rgb(110,110,110);
+    }
+    
+    /* font label responsivi */
+    .countdown-label {
+        font-size: clamp(12px, 3vw, 32px);
+        color: rgb(110,110,110);
+    }
+    /* media query per smartphone stretti */
+    @media (max-width: 500px) {
+        .countdown-number { font-size: 15vw; }
+        .countdown-label { font-size: 5vw; }
+    }
+</style>
     """, unsafe_allow_html=True)
 
     def add_bg_from_local(image_file):
@@ -111,47 +131,63 @@ def main():
         a,b,c,d = st.columns (4)
 
         with a:
-            st.markdown(
-                f"""
-                <div style='text-align:center'>
-                    <span style='font-size:64px; font-weight:bold;'>{days}</span><br>
-                    <span style='font-size:24px;'>Giorni</span>
-                </div>
-                """,
-                unsafe_allow_html=True
-            )
+            st.markdown("<div class='countdown-number'>{}</div><div class='countdown-label'>giorni</div>".format(days),
+                        unsafe_allow_html=True)
         with b:
             st.markdown(
-                f"""
-                <div style='text-align:center;color: rgb(110, 110, 110)'>
-                    <span style='font-size:64px; font-weight:bold;'>{hours:02d}</span><br>
-                    <span style='font-size:24px;'>Ore</span>
-                </div>
-                """,
-                unsafe_allow_html=True
-            )
+                "<div class='countdown-number'>{:02d}</div><div class='countdown-label'>ore</div>".format(hours),
+                unsafe_allow_html=True)
         with c:
             st.markdown(
-                f"""
-                <div style='text-align:center; color: rgb(209, 160, 84)'>
-                    <span style='font-size:64px; font-weight:bold;'>{minutes:02d}</span><br>
-                    <span style='font-size:24px;'>Minuti</span>
-                </div>
-                """,
-                unsafe_allow_html=True
-            )
+                "<div class='countdown-number'>{:02d}</div><div class='countdown-label'>minuti</div>".format(minutes),
+                unsafe_allow_html=True)
         with d:
             st.markdown(
-                f"""
-                <div style='text-align:center; color: rgb(255, 255, 255)';>
-                    <span style='font-size:64px; font-weight:bold;'>{seconds:02d}</span><br>
-                    <span style='font-size:24px;'>Secondi</span>
-                </div>
-                """,
-                unsafe_allow_html=True
-            )
+                "<div class='countdown-number'>{:02d}</div><div class='countdown-label'>secondi</div>".format(seconds),
+                unsafe_allow_html=True)
 
-        st.markdown("</div>", unsafe_allow_html=True)
+        # with a:
+        #     st.markdown(
+        #         f"""
+        #         <div style='text-align:center'>
+        #             <span style='font-size:64px; font-weight:bold;'>{days}</span><br>
+        #             <span style='font-size:24px;'>Giorni</span>
+        #         </div>
+        #         """,
+        #         unsafe_allow_html=True
+        #     )
+        # with b:
+        #     st.markdown(
+        #         f"""
+        #         <div style='text-align:center;color: rgb(110, 110, 110)'>
+        #             <span style='font-size:64px; font-weight:bold;'>{hours:02d}</span><br>
+        #             <span style='font-size:24px;'>Ore</span>
+        #         </div>
+        #         """,
+        #         unsafe_allow_html=True
+        #     )
+        # with c:
+        #     st.markdown(
+        #         f"""
+        #         <div style='text-align:center; color: rgb(209, 160, 84)'>
+        #             <span style='font-size:64px; font-weight:bold;'>{minutes:02d}</span><br>
+        #             <span style='font-size:24px;'>Minuti</span>
+        #         </div>
+        #         """,
+        #         unsafe_allow_html=True
+        #     )
+        # with d:
+        #     st.markdown(
+        #         f"""
+        #         <div style='text-align:center; color: rgb(255, 255, 255)';>
+        #             <span style='font-size:64px; font-weight:bold;'>{seconds:02d}</span><br>
+        #             <span style='font-size:24px;'>Secondi</span>
+        #         </div>
+        #         """,
+        #         unsafe_allow_html=True
+        #     )
+        #
+        # st.markdown("</div>", unsafe_allow_html=True)
 
 
 if __name__ == "__main__":
