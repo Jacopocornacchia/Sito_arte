@@ -56,16 +56,21 @@ def main():
         flex-direction: column;
         justify-content: center;  /* centra verticalmente numeri e label */
         align-items: center;      /* centra orizzontalmente numeri e label */
+        margin: 0 1vw;                /* spazio tra le colonne */
     }
     /* Wrapper flessibile per centrare il contenuto verticale e orizzontale */
     .center-wrapper {
         display: flex;
         flex-direction: column; 
-        justify-content: center;  /* centra verticalmente in base al contenuto */
+        justify-content: flex-start;
         align-items: center;      /* centra orizzontalmente */
         height: 100%;
         padding: 1vw;
         text-align: center;
+        padding-top: 3vh;              /* spazio sopra */
+        padding-left: 2vw;             /* margini laterali */
+        padding-right: 2vw;
+
     }
     
         /* font numeri countdown responsivi */
