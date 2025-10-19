@@ -8,7 +8,14 @@ import base64
 def main():
 
     st.set_page_config(page_title="Alone", layout="centered")
-
+    css = '''
+    <style>
+    section.main > div:has(~ footer ) {
+        padding-bottom: 5px;
+    }
+    </style>
+    '''
+    st.markdown(css, unsafe_allow_html=True)
     # st.markdown("""
     # <style>
     # /* container principale full screen */
@@ -77,9 +84,6 @@ def main():
     now = datetime.now()
     remaining = target_date - now
     st_autorefresh(interval=1000)
-
-
-    placeholder = st.empty()
 
 
     if remaining.total_seconds() <= 0:
