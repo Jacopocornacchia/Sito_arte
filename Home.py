@@ -8,14 +8,16 @@ import base64
 def main():
 
     st.set_page_config(page_title="Alone", layout="centered")
-    css = '''
-    <style>
-    section.main > div:has(~ footer ) {
-        padding-bottom: 5px;
-    }
-    </style>
-    '''
-    st.markdown(css, unsafe_allow_html=True)
+    st.markdown("""
+        <style>
+        .block-container {
+            padding-top: 0rem;
+        }
+        header {
+            visibility: hidden;
+        }
+        </style>
+    """, unsafe_allow_html=True)
     # st.markdown("""
     # <style>
     # /* container principale full screen */
