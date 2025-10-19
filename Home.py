@@ -46,7 +46,7 @@ def main():
         height: auto;        /* lascia che si adatti */
         padding: 0;
         margin: 0;
-        overflow: hidden;    /* nasconde scrollbar verticale */
+        overflow: visible;    /* nasconde scrollbar verticale */
     }
 
     /* Wrapper flessibile per centrare il contenuto verticale e orizzontale */
@@ -55,7 +55,6 @@ def main():
         flex-direction: column; 
         justify-content: flex-start;
         align-items: center;      /* centra orizzontalmente */
-        padding: 1vw;
         text-align: center;
         padding-top: 1vh;              /* spazio sopra */
         padding-left: 2vw;             /* margini laterali */
