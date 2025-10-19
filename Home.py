@@ -43,13 +43,26 @@ def main():
     <style>
     
     [data-testid="stAppViewContainer"] {     /* altezza viewport */
-        height: 100%;
+        height: auto;        /* lascia che si adatti */
         min-height: 100vh;
         padding: 0;
         margin: 0;
         overflow: hidden;    /* nasconde scrollbar verticale */
     }
-    
+
+    /* Wrapper flessibile per centrare il contenuto verticale e orizzontale */
+    .center-wrapper {
+        display: flex;
+        flex-direction: column; 
+        justify-content: flex-start;
+        align-items: center;      /* centra orizzontalmente */
+        padding: 1vw;
+        text-align: center;
+        padding-top: 1vh;              /* spazio sopra */
+        padding-left: 2vw;             /* margini laterali */
+        padding-right: 2vw;
+
+    }
     /* stile delle colonne interne */
     .countdown-col {
         display: flex;
@@ -58,21 +71,6 @@ def main():
         align-items: center;      /* centra orizzontalmente numeri e label */
         margin: 0 1vw;                /* spazio tra le colonne */
     }
-    /* Wrapper flessibile per centrare il contenuto verticale e orizzontale */
-    .center-wrapper {
-        display: flex;
-        flex-direction: column; 
-        justify-content: flex-start;
-        align-items: center;      /* centra orizzontalmente */
-        height: 100%;
-        padding: 1vw;
-        text-align: center;
-        padding-top: 3vh;              /* spazio sopra */
-        padding-left: 2vw;             /* margini laterali */
-        padding-right: 2vw;
-
-    }
-    
         /* font numeri countdown responsivi */
     .countdown-number {
         font-size: clamp(24px, 10vw, 80px);
