@@ -44,7 +44,6 @@ def main():
     
     [data-testid="stAppViewContainer"] {     /* altezza viewport */
         height: auto;        /* lascia che si adatti */
-        min-height: 100vh;
         padding: 0;
         margin: 0;
         overflow: hidden;    /* nasconde scrollbar verticale */
