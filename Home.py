@@ -54,7 +54,7 @@ def main():
     .countdown-col {
         display: flex;
         flex-direction: column;
-        justify-content: center;  /* centra verticalmente numeri e label */
+        justify-content: flex-start;  /* centra verticalmente numeri e label */
         align-items: center;      /* centra orizzontalmente numeri e label */
         margin: 0 1vw;                /* spazio tra le colonne */
     }
