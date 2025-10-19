@@ -7,7 +7,7 @@ import base64
 
 def main():
 
-    st.set_page_config(page_title="Alone", layout="wide")
+    st.set_page_config(page_title="Alone", layout="centered")
     css = '''
     <style>
     section.main > div:has(~ footer ) {
@@ -44,8 +44,9 @@ def main():
     
     [data-testid="stAppViewContainer"] {     /* altezza viewport */
         height: auto;        /* lascia che si adatti */
-        padding: 0;
-        margin: 0;
+        padding: 0 ! important;
+        margin: 0 !important;
+        min-height: 0 !important; /* rimuove l’altezza minima predefinita */
         overflow: hidden;    /* nasconde scrollbar verticale */
     }
 
