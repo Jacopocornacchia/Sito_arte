@@ -1,30 +1,153 @@
 import streamlit as st
-import time
+from datetime import datetime
+from streamlit_autorefresh import st_autorefresh
+import base64
+
 
 
 def main():
 
-    st.set_page_config(page_title="Download Audio", layout="centered")
+    st.set_page_config(page_title="Alone", layout="centered")
 
-    st.title("Il tuo audio sarà pronto tra:")
+    # st.markdown("""
+    # <style>
+    # /* container principale full screen */
+    # [data-testid="stAppViewContainer"] {     /* altezza viewport */
+    #     min-height: 100vh;
+    #     height: 100%;
+    #     padding: 0;
+    #     margin: 0;
+    #     overflow: hidden;    /* nasconde scrollbar verticale */
+    # }
+    #
+    # /* container per centrare contenuto */
+    # .fullscreen-center {
+    #     display: flex;
+    #     justify-content: center;  /* centra orizzontalmente */
+    #     align-items: center;      /* centra verticalmente */
+    #     height: 100%;             /* occupa tutto il container */
+    #     text-align: center;
+    # }
+    #
+    # </style>
+    # """, unsafe_allow_html=True)
+
+    st.markdown("""
+    <style>
+    
+    [data-testid="stAppViewContainer"] {     /* altezza viewport */
+        height: 100vh;
+        padding: 0;
+        margin: 0;
+        overflow: hidden;    /* nasconde scrollbar verticale */
+    }
+    /* Wrapper flessibile per centrare il contenuto verticale e orizzontale */
+    .center-wrapper {
+        display: flex;
+        flex-direction: column; 
+        justify-content: center;  /* centra verticalmente in base al contenuto */
+        align-items: center;      /* centra orizzontalmente */
+        height: 100%;
+        text-align: center;
+    }
+    """, unsafe_allow_html=True)
+
+    def add_bg_from_local(image_file):
+        with open(image_file, "rb") as f:
+            encoded = base64.b64encode(f.read()).decode()
+        css = f"""
+        <style>
+        [data-testid="stAppViewContainer"] {{
+            background-image: url("data:image/png;base64,{encoded}");
+            background-size: cover;
+            background-position: center;
+        }}
+        [data-testid="stHeader"], [data-testid="stToolbar"] {{
+            background: rgba(0,0,0,0);
+        }}
+        </style>
+        """
+        st.markdown(css, unsafe_allow_html=True)
+
+    add_bg_from_local("Background_corto.png")
 
     # Imposta durata countdown in secondi
-    countdown_time = 10
+    target_date = datetime(2025,10,19,16,10,50)
+    now = datetime.now()
+    remaining = target_date - now
+    st_autorefresh(interval=1000)
+
 
     placeholder = st.empty()
 
-    for i in range(countdown_time, 0, -1):
-        placeholder.markdown(f"<h1 style='text-align:center'>{i}</h1>", unsafe_allow_html=True)
-        time.sleep(1)
 
-    placeholder.markdown("<h1 style='text-align:center'>Forza Lazio</h1>", unsafe_allow_html=True)
+    if remaining.total_seconds() <= 0:
 
-    # Apri il file audio in modalità binaria
-    with open("Audio_Marta.aac", "rb") as f:
-        audio_bytes = f.read()
+        # Apri il file audio in modalità binaria
+        with open("Audio_Marta.aac", "rb") as f:
+            audio_bytes = f.read()
 
-    # Mostra il player audio
-    st.audio(audio_bytes, format="audio/aac")
+        # Wrapper che centra tutto
+        st.markdown("<div class='center-wrapper'>", unsafe_allow_html=True)
+        st.markdown("<div style='height:20vh;'></div>", unsafe_allow_html=True)
+
+        # Mostra il player audio
+        st.audio(audio_bytes, format="audio/aac")
+
+        st.markdown("</div>", unsafe_allow_html=True)
+
+    else:
+        days = remaining.days
+        hours, remainder = divmod(remaining.seconds, 3600)
+        minutes, seconds = divmod(remainder, 60)
+
+        # Wrapper che centra tutto
+        st.markdown("<div class='center-wrapper'>", unsafe_allow_html=True)
+        a,b,c,d = st.columns (4)
+
+        with a:
+            st.markdown(
+                f"""
+                <div style='text-align:center'>
+                    <span style='font-size:64px; font-weight:bold;'>{days}</span><br>
+                    <span style='font-size:24px;'>Giorni</span>
+                </div>
+                """,
+                unsafe_allow_html=True
+            )
+        with b:
+            st.markdown(
+                f"""
+                <div style='text-align:center;color: rgb(110, 110, 110)'>
+                    <span style='font-size:64px; font-weight:bold;'>{hours:02d}</span><br>
+                    <span style='font-size:24px;'>Ore</span>
+                </div>
+                """,
+                unsafe_allow_html=True
+            )
+        with c:
+            st.markdown(
+                f"""
+                <div style='text-align:center; color: rgb(209, 160, 84)'>
+                    <span style='font-size:64px; font-weight:bold;'>{minutes:02d}</span><br>
+                    <span style='font-size:24px;'>Minuti</span>
+                </div>
+                """,
+                unsafe_allow_html=True
+            )
+        with d:
+            st.markdown(
+                f"""
+                <div style='text-align:center; color: rgb(255, 255, 255)';>
+                    <span style='font-size:64px; font-weight:bold;'>{seconds:02d}</span><br>
+                    <span style='font-size:24px;'>Secondi</span>
+                </div>
+                """,
+                unsafe_allow_html=True
+            )
+
+        st.markdown("</div>", unsafe_allow_html=True)
+
 
 if __name__ == "__main__":
     main()
