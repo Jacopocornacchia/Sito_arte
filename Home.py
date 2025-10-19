@@ -7,7 +7,7 @@ import base64
 
 def main():
 
-    st.set_page_config(page_title="Alone", layout="centered")
+    st.set_page_config(page_title="Alone", layout="wide")
     css = '''
     <style>
     section.main > div:has(~ footer ) {
@@ -46,7 +46,7 @@ def main():
         height: auto;        /* lascia che si adatti */
         padding: 0;
         margin: 0;
-        overflow: visible;    /* nasconde scrollbar verticale */
+        overflow: hidden;    /* nasconde scrollbar verticale */
     }
 
     /* Wrapper flessibile per centrare il contenuto verticale e orizzontale */
@@ -56,10 +56,6 @@ def main():
         justify-content: flex-start;
         align-items: center;      /* centra orizzontalmente */
         text-align: center;
-        padding-top: 1vh;              /* spazio sopra */
-        padding-left: 2vw;             /* margini laterali */
-        padding-right: 2vw;
-
     }
     /* stile delle colonne interne */
     .countdown-col {
@@ -134,7 +130,6 @@ def main():
         days = remaining.days
         hours, remainder = divmod(remaining.seconds, 3600)
         minutes, seconds = divmod(remainder, 60)
-
         # Wrapper che centra tutto
         st.markdown("<div class='center-wrapper'>", unsafe_allow_html=True)
         a,b,c,d = st.columns (4)
