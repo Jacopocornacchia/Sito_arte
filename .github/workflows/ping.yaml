@@ -3,7 +3,7 @@ name: Ping URL every 8 hours
 # Schedulazione
 on:
   schedule:
-    - cron: "0 */ 8 * * *"  # ogni 8 ore
+    - cron: "0 */8 * * *" # ogni 8 ore
   workflow_dispatch:       # permette di avviare manualmente il job
 
 jobs:
