@@ -125,7 +125,20 @@ def main():
         st.markdown("<div style='height:20vh;'></div>", unsafe_allow_html=True)
 
         # Mostra il player audio
-        st.audio(audio_bytes, format="audio/aac")
+        # st.audio(audio_bytes, format="audio/aac")
+
+        # Codifica in base64
+        audio_base64 = base64.b64encode(audio_bytes).decode()
+
+        # Player HTML senza opzione di download
+        audio_html = f"""
+        <audio controls controlsList="nodownload">
+          <source src="data:audio/mp3;base64,{audio_base64}" type="audio/mp3">
+          Il tuo browser non supporta l'audio.
+        </audio>
+        """
+
+        st.markdown(audio_html, unsafe_allow_html=True)
 
         st.markdown("</div>", unsafe_allow_html=True)
 
