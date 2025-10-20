@@ -127,12 +127,21 @@ def main():
         # Mostra il player audio
         # st.audio(audio_bytes, format="audio/aac")
 
+        st.markdown("""
+        <style>
+        audio::-internal-media-controls-download-button { display:none; }
+        audio::-webkit-media-controls-download-button { display:none; }
+        audio::-webkit-media-controls-playback-rate-button { display:none; }
+        audio::-webkit-media-controls-enclosure { overflow:hidden; }
+        audio::-webkit-media-controls-panel { background-color: transparent; }
+        </style>
+        """, unsafe_allow_html=True)
         # Codifica in base64
         audio_base64 = base64.b64encode(audio_bytes).decode()
 
         # Player HTML senza opzione di download
         audio_html = f"""
-        <audio controls controlsList="nodownload">
+        <audio controls controlsList="nodownload noplaybackrate nofullscreen" style="width: 600px; height: 40px;">
           <source src="data:audio/mp3;base64,{audio_base64}" type="audio/mp3">
           Il tuo browser non supporta l'audio.
         </audio>
