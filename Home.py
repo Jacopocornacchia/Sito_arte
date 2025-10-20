@@ -141,7 +141,7 @@ def main():
 
         # Player HTML senza opzione di download
         audio_html = f"""
-        <audio controls controlsList="nodownload noplaybackrate nofullscreen" style="width: 600px; height: 40px;">
+        <audio controls controlsList="nodownload noplaybackrate nofullscreen" style="width: 100%; height: 40px;">
           <source src="data:audio/mp3;base64,{audio_base64}" type="audio/mp3">
           Il tuo browser non supporta l'audio.
         </audio>
