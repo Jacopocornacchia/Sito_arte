@@ -16,7 +16,7 @@ jobs:
           # Se hai cookie o token privati, salva come secret e mappalo qui:
           # COOKIE: ${{ secrets.MY_COOKIE }}
         run: |
-          TARGET_URL="https://mia-app.streamlit.app"
+          TARGET_URL="https://alone-curvapure.streamlit.app"
           echo "Pinging $TARGET_URL as a browser-like client..."
 
           curl -sS -L --compressed \
