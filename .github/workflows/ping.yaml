@@ -7,11 +7,54 @@ on:
   workflow_dispatch:       # permette di avviare manualmente il job
 
 jobs:
-  ping:
+  ping-as-browser:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Ping URL
+      - name: Ping URL imitating a browser
+        env:
+          TARGET_URL: https://alone-curvapura.streamlit.app
+          # Se hai cookie o token privati, salva come secret e mappalo qui:
+          # COOKIE: ${{ secrets.MY_COOKIE }}
         run: |
-          echo "Pinging URL..."
-          curl -s -L https://alone-curvapura.streamlit.app/
+          echo "Pinging $TARGET_URL as a browser-like client..."
+
+          # User-Agent tipico di Chrome (esempio)
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/117.0.0.0 Safari/537.36"
+
+          # Header browser-like
+          HEADERS=(
+            -H "User-Agent: $UA"
+            -H "Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8"
+            -H "Accept-Language: en-US,en;q=0.9,it-IT,it;q=0.8"
+            -H "Connection: keep-alive"
+            -H "Upgrade-Insecure-Requests: 1"
+            -H "Sec-Fetch-Dest: document"
+            -H "Sec-Fetch-Mode: navigate"
+            -H "Sec-Fetch-Site: none"
+            -H "Sec-Fetch-User: ?1"
+          )
+
+          # Se hai bisogno di passare cookie o header sensibili, usa secrets:
+          # HEADERS+=(-H "Cookie: $COOKIE")
+
+          # Segui redirect (-L), decomprimi (--compressed), non mostrare body ma ritorna HTTP code e URL finale
+          HTTP_INFO=$(curl -sS -L --compressed "${HEADERS[@]}" -o /dev/null -w "%{http_code} %{url_effective}")
+
+          echo "Result: $HTTP_INFO"
+
+          HTTP_CODE=$(echo $HTTP_INFO | awk '{print $1}')
+          FINAL_URL=$(echo $HTTP_INFO | awk '{print $2}')
+
+          echo "HTTP status: $HTTP_CODE  Final URL: $FINAL_URL"
+
+          # Optionale: stampa l'header completo della risposta finale per debug
+          echo "---- Response headers (final) ----"
+          curl -sS -L --compressed "${HEADERS[@]}" -I "$TARGET_URL" | sed -n '1,200p'
+
+          # Fallisci se non 200
+          if [ "$HTTP_CODE" != "200" ]; then
+            echo "Ping failed (status $HTTP_CODE). Exiting with error."
+            exit 1
+          fi
+
+          echo "Ping OK (200)."
