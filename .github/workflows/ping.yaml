@@ -16,13 +16,10 @@ jobs:
           # Se hai cookie o token privati, salva come secret e mappalo qui:
           # COOKIE: ${{ secrets.MY_COOKIE }}
         run: |
-          TARGET_URL="https://alone-curvapura.streamlit.app"
-          echo "Pinging $TARGET_URL as a browser-like client..."
+          echo "Pinging URL..."
+          URL="https://alone-curvapura.streamlit.app"
 
-          curl -sS -L --compressed \
+           curl -s -L \
             -H "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/117.0.0.0 Safari/537.36" \
-            -H "Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8" \
-            -H "Accept-Language: en-US,en;q=0.9,it-IT,it;q=0.8" \
-            -H "Connection: keep-alive" \
-            -H "Upgrade-Insecure-Requests: 1" \
-            "$TARGET_URL"
+            "$URL"
+
