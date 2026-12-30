@@ -29,11 +29,11 @@ const archive: Record<string, ArchiveWork[]> = {
       slug: "pregare-per-abbraccio",
       title: "Pregare per un abbraccio",
       location: "Radicondoli, IT",
-      image: "/images/pregare-abbraccio/pregare_cover_lab.webp",
+      image: "/Sito_arte/images/pregare-abbraccio/pregare_cover_lab.webp",
       alt: "Immagine completa pregare per un abbraccio",
       homePhoto: [
         {
-          image: "/images/pregare-abbraccio/pregare_cover_home.webp",
+          image: "/Sito_arte/images/pregare-abbraccio/pregare_cover_home.webp",
           alt: "Immagine evocativa pregare per un abbraccio"
         },
       ],
@@ -42,11 +42,11 @@ const archive: Record<string, ArchiveWork[]> = {
       slug: "fine-del-mondo",
       title: "La fine del mondo",
       location: "Villa Celle, IT",
-      image: "/images/fine-del-mondo/tentativo2.webp",
+      image: "/Sito_arte/images/fine-del-mondo/tentativo2.webp",
       alt: "Immagine Completa",
       homePhoto: [
         {
-          image: "/images/fine-del-mondo/finemondo_cover_home.webp",
+          image: "/Sito_arte/images/fine-del-mondo/finemondo_cover_home.webp",
           alt: "Immagine evocativa pregare per un abbraccio"
         },
       ],
@@ -57,11 +57,11 @@ const archive: Record<string, ArchiveWork[]> = {
       slug: "alone",
       title: "Alone",
       location: "Roma, IT",
-      image: "/images/alone/alone_cover_lav.webp",
+      image: "/Sito_arte/images/alone/alone_cover_lav.webp",
       alt: "Opera Intera Alone",
       homePhoto: [
         {
-          image: "/images/alone/alone_cover_home.webp",
+          image: "/Sito_arte/images/alone/alone_cover_home.webp",
           alt: "Immagine evocativa"
         },
       ],
@@ -70,11 +70,11 @@ const archive: Record<string, ArchiveWork[]> = {
       slug: "intermittenza",
       title: "Intermittenza",
       location: "",
-      image: "/images/intermittenza/Intermittenza_cover_lav.webp",
+      image: "/Sito_arte/images/intermittenza/Intermittenza_cover_lav.webp",
       alt: "Opera Intera Intermittenza",
       homePhoto: [
         {
-          image: "/images/intermittenza/Intermittenza_cover_home.webp",
+          image: "/Sito_arte/images/intermittenza/Intermittenza_cover_home.webp",
           alt: "Dettaglio per Home Intermittenza"
         },
       ],
@@ -83,11 +83,11 @@ const archive: Record<string, ArchiveWork[]> = {
       slug: "pinocchio",
       title: "Pinocchio",
       location: "",
-      image: "/images/pinocchio/pinocchio_cover_lav.webp",
+      image: "/Sito_arte/images/pinocchio/pinocchio_cover_lav.webp",
       alt: "Opera intera Pinocchio",
       homePhoto: [
         {
-          image: "/images/pinocchio/pinocchio_home.webp",
+          image: "/Sito_arte/images/pinocchio/pinocchio_home.webp",
           alt: "Dettaglio per Home Pinocchio"
         },
       ],
@@ -96,15 +96,15 @@ const archive: Record<string, ArchiveWork[]> = {
       slug: "ver-sacrum",
       title: "Ver Sacrum",
       location: "Narni, IT",
-      image: "/images/ver_sacrum/Lavori_cop.webp",
+      image: "/Sito_arte/images/ver_sacrum/Lavori_cop.webp",
       alt: "Dettaglio opera esterna Narni",
       homePhoto: [
         {
-          image: "/images/ver_sacrum/Home_ghiande.JPG",
+          image: "/Sito_arte/images/ver_sacrum/Home_ghiande.JPG",
           alt: "Dettaglio delle ghiande di Ver Sacrum-esterno",
         },
         {
-          image: "/images/ver_sacrum/Home_esterno.webp",
+          image: "/Sito_arte/images/ver_sacrum/Home_esterno.webp",
           alt: "Dettaglio delle ghiande di Ver Sacrum-interno",
         },
       ],
@@ -115,10 +115,10 @@ const archive: Record<string, ArchiveWork[]> = {
       slug: "memoria-di-virbio",
       title: "Memoria di Virbio",
       location: "",
-      image: "/images/memoria-virbio/Virbio_cover_lav.webp",
+      image: "/Sito_arte/images/memoria-virbio/Virbio_cover_lav.webp",
       alt: "Immagine opera Memoria di Virbio",
       homePhoto: [{
-        image: "/images/memoria-virbio/tentativo_1.webp",
+        image: "/Sito_arte/images/memoria-virbio/tentativo_1.webp",
         alt: "Dettaglio bacca Virbio"
       }],
     },
@@ -128,10 +128,10 @@ const archive: Record<string, ArchiveWork[]> = {
       slug: "stagione-amore",
       title: "La stagione dell'amore",
       location: "Bologna, IT",
-      image: "/images/stagione-amore/amore_cover_lav.webp",
+      image: "/Sito_arte/images/stagione-amore/amore_cover_lav.webp",
       alt: "Immagine per opera La stagione dell'amore",
       homePhoto: [{
-        image: "/images/stagione-amore/amore_home.webp",
+        image: "/Sito_arte/images/stagione-amore/amore_home.webp",
         alt: "Dettaglio per Home",
       }],
     },
