@@ -1,0 +1,505 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="439e8861-8c84-48cd-9b24-8cd37c04db5e" name="Changes" comment="Sistemo Ping come Browser 8">
+      <change beforePath="$PROJECT_DIR$/.devcontainer/devcontainer.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.github/workflows/ping.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/Sitiweb.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Audio_Marta.aac" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Background_corto.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Background_lungo.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Home.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+        <option value="JavaScript File" />
+        <option value="Python Script" />
+        <option value="Jupyter Notebook" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="RESET_MODE" value="MIXED" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Jacopocornacchia&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Jacopocornacchia/Alone_Marta.git&quot;,
+    &quot;accountId&quot;: &quot;03ea1996-489f-4845-8897-508ed0f51fc2&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
+  <component name="ProjectId" id="344D4E9FED2LL324AQEtkXu4gib" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_MARK_IGNORED_FILES_AS_EXCLUDED": "true",
+    "DefaultHtmlFileTemplate": "HTML File",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/a44178c/PycharmProjects/Sitiweb",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "vcs.Git",
+    "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "com.intellij.ide.scratch.ScratchImplUtil$2/New Scratch File": [
+      "yaml",
+      "PLAIN_TEXT"
+    ]
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\a44178c\PycharmProjects\Sitiweb" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\a44178c\PycharmProjects\Sitiweb\.github" />
+      <recent name="C:\Users\a44178c\PycharmProjects\Sitiweb\workflows" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-b3d66beaba9a-c6efb3732140-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.26199.168" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="439e8861-8c84-48cd-9b24-8cd37c04db5e" name="Changes" comment="" />
+      <created>1760463759941</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1760463759941</updated>
+      <workItem from="1760463760992" duration="5719000" />
+      <workItem from="1760878068949" duration="33965000" />
+    </task>
+    <task id="LOCAL-00001" summary="Prima versione">
+      <option name="closed" value="true" />
+      <created>1760470330125</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1760470330125</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Prima versione">
+      <option name="closed" value="true" />
+      <created>1760471587881</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1760471587881</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Versione Laziale">
+      <option name="closed" value="true" />
+      <created>1760472069661</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1760472069661</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Versione Laziale">
+      <option name="closed" value="true" />
+      <created>1760472110605</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1760472110605</updated>
+    </task>
+    <task id="LOCAL-00005" summary="Prima versione decente">
+      <option name="closed" value="true" />
+      <created>1760882679320</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1760882679320</updated>
+    </task>
+    <task id="LOCAL-00006" summary="Aggiunta requirments">
+      <option name="closed" value="true" />
+      <created>1760883586328</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1760883586328</updated>
+    </task>
+    <task id="LOCAL-00007" summary="Rinominato file">
+      <option name="closed" value="true" />
+      <created>1760883762828</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1760883762828</updated>
+    </task>
+    <task id="LOCAL-00008" summary="Tentativo per app Mobile">
+      <option name="closed" value="true" />
+      <created>1760884117696</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1760884117696</updated>
+    </task>
+    <task id="LOCAL-00009" summary="Secondo tentativo per app Mobile">
+      <option name="closed" value="true" />
+      <created>1760884366821</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1760884366821</updated>
+    </task>
+    <task id="LOCAL-00010" summary="Terzo tentativo per app Mobile">
+      <option name="closed" value="true" />
+      <created>1760884963450</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1760884963450</updated>
+    </task>
+    <task id="LOCAL-00011" summary="Quarto tentativo per app Mobile">
+      <option name="closed" value="true" />
+      <created>1760885192738</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1760885192738</updated>
+    </task>
+    <task id="LOCAL-00012" summary="Quinto tentativo per app Mobile">
+      <option name="closed" value="true" />
+      <created>1760885447619</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1760885447619</updated>
+    </task>
+    <task id="LOCAL-00013" summary="Sesto tentativo per app Mobile">
+      <option name="closed" value="true" />
+      <created>1760885543691</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1760885543691</updated>
+    </task>
+    <task id="LOCAL-00014" summary="Settimo tentativo per app Mobile">
+      <option name="closed" value="true" />
+      <created>1760885847387</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1760885847387</updated>
+    </task>
+    <task id="LOCAL-00015" summary="Ottavo tentativo per app Mobile">
+      <option name="closed" value="true" />
+      <created>1760885969976</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1760885969976</updated>
+    </task>
+    <task id="LOCAL-00016" summary="Nono tentativo per app Mobile">
+      <option name="closed" value="true" />
+      <created>1760886109395</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1760886109395</updated>
+    </task>
+    <task id="LOCAL-00017" summary="Nono tentativo per app Mobile">
+      <option name="closed" value="true" />
+      <created>1760886747052</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1760886747052</updated>
+    </task>
+    <task id="LOCAL-00018" summary="Decimo tentativo per app Mobile">
+      <option name="closed" value="true" />
+      <created>1760886991328</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1760886991328</updated>
+    </task>
+    <task id="LOCAL-00019" summary="Undicesimo tentativo per app Mobile">
+      <option name="closed" value="true" />
+      <created>1760887316942</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1760887316942</updated>
+    </task>
+    <task id="LOCAL-00020" summary="Dodicesimo tentativo per app Mobile">
+      <option name="closed" value="true" />
+      <created>1760887368383</created>
+      <option name="number" value="00020" />
+      <option name="presentableId" value="LOCAL-00020" />
+      <option name="project" value="LOCAL" />
+      <updated>1760887368383</updated>
+    </task>
+    <task id="LOCAL-00021" summary="Tredicesimo tentativo per app Mobile">
+      <option name="closed" value="true" />
+      <created>1760887449299</created>
+      <option name="number" value="00021" />
+      <option name="presentableId" value="LOCAL-00021" />
+      <option name="project" value="LOCAL" />
+      <updated>1760887449299</updated>
+    </task>
+    <task id="LOCAL-00022" summary="Quattordicesimo tentativo per app Mobile">
+      <option name="closed" value="true" />
+      <created>1760887777953</created>
+      <option name="number" value="00022" />
+      <option name="presentableId" value="LOCAL-00022" />
+      <option name="project" value="LOCAL" />
+      <updated>1760887777953</updated>
+    </task>
+    <task id="LOCAL-00023" summary="Cambio giorno App Mobile">
+      <option name="closed" value="true" />
+      <created>1760989669369</created>
+      <option name="number" value="00023" />
+      <option name="presentableId" value="LOCAL-00023" />
+      <option name="project" value="LOCAL" />
+      <updated>1760989669369</updated>
+    </task>
+    <task id="LOCAL-00024" summary="Prova Scaricare Audio">
+      <option name="closed" value="true" />
+      <created>1760989808806</created>
+      <option name="number" value="00024" />
+      <option name="presentableId" value="LOCAL-00024" />
+      <option name="project" value="LOCAL" />
+      <updated>1760989808806</updated>
+    </task>
+    <task id="LOCAL-00025" summary="Prova No Download">
+      <option name="closed" value="true" />
+      <created>1760990192524</created>
+      <option name="number" value="00025" />
+      <option name="presentableId" value="LOCAL-00025" />
+      <option name="project" value="LOCAL" />
+      <updated>1760990192524</updated>
+    </task>
+    <task id="LOCAL-00026" summary="Prova No Download 2">
+      <option name="closed" value="true" />
+      <created>1760990502549</created>
+      <option name="number" value="00026" />
+      <option name="presentableId" value="LOCAL-00026" />
+      <option name="project" value="LOCAL" />
+      <updated>1760990502549</updated>
+    </task>
+    <task id="LOCAL-00027" summary="Prova No Download 3">
+      <option name="closed" value="true" />
+      <created>1760990639350</created>
+      <option name="number" value="00027" />
+      <option name="presentableId" value="LOCAL-00027" />
+      <option name="project" value="LOCAL" />
+      <updated>1760990639350</updated>
+    </task>
+    <task id="LOCAL-00028" summary="Rimesso con il Countdown">
+      <option name="closed" value="true" />
+      <created>1760990774466</created>
+      <option name="number" value="00028" />
+      <option name="presentableId" value="LOCAL-00028" />
+      <option name="project" value="LOCAL" />
+      <updated>1760990774466</updated>
+    </task>
+    <task id="LOCAL-00029" summary="Aggiungo Ping">
+      <option name="closed" value="true" />
+      <created>1760993864611</created>
+      <option name="number" value="00029" />
+      <option name="presentableId" value="LOCAL-00029" />
+      <option name="project" value="LOCAL" />
+      <updated>1760993864611</updated>
+    </task>
+    <task id="LOCAL-00030" summary="Sistemo destinazione Ping">
+      <option name="closed" value="true" />
+      <created>1760993964876</created>
+      <option name="number" value="00030" />
+      <option name="presentableId" value="LOCAL-00030" />
+      <option name="project" value="LOCAL" />
+      <updated>1760993964876</updated>
+    </task>
+    <task id="LOCAL-00031" summary="Sistemo destinazione Ping 2">
+      <option name="closed" value="true" />
+      <created>1760994144002</created>
+      <option name="number" value="00031" />
+      <option name="presentableId" value="LOCAL-00031" />
+      <option name="project" value="LOCAL" />
+      <updated>1760994144002</updated>
+    </task>
+    <task id="LOCAL-00032" summary="Sistemo destinazione Ping 3">
+      <option name="closed" value="true" />
+      <created>1760994242901</created>
+      <option name="number" value="00032" />
+      <option name="presentableId" value="LOCAL-00032" />
+      <option name="project" value="LOCAL" />
+      <updated>1760994242901</updated>
+    </task>
+    <task id="LOCAL-00033" summary="Sistemo destinazione Ping 4">
+      <option name="closed" value="true" />
+      <created>1760994403294</created>
+      <option name="number" value="00033" />
+      <option name="presentableId" value="LOCAL-00033" />
+      <option name="project" value="LOCAL" />
+      <updated>1760994403294</updated>
+    </task>
+    <task id="LOCAL-00034" summary="Sistemo Ping come Browser">
+      <option name="closed" value="true" />
+      <created>1760995045559</created>
+      <option name="number" value="00034" />
+      <option name="presentableId" value="LOCAL-00034" />
+      <option name="project" value="LOCAL" />
+      <updated>1760995045559</updated>
+    </task>
+    <task id="LOCAL-00035" summary="Sistemo Ping come Browser">
+      <option name="closed" value="true" />
+      <created>1760995328719</created>
+      <option name="number" value="00035" />
+      <option name="presentableId" value="LOCAL-00035" />
+      <option name="project" value="LOCAL" />
+      <updated>1760995328719</updated>
+    </task>
+    <task id="LOCAL-00036" summary="Sistemo Ping come Browser 2">
+      <option name="closed" value="true" />
+      <created>1760995348475</created>
+      <option name="number" value="00036" />
+      <option name="presentableId" value="LOCAL-00036" />
+      <option name="project" value="LOCAL" />
+      <updated>1760995348475</updated>
+    </task>
+    <task id="LOCAL-00037" summary="Sistemo Ping come Browser 3">
+      <option name="closed" value="true" />
+      <created>1760995364623</created>
+      <option name="number" value="00037" />
+      <option name="presentableId" value="LOCAL-00037" />
+      <option name="project" value="LOCAL" />
+      <updated>1760995364623</updated>
+    </task>
+    <task id="LOCAL-00038" summary="Sistemo Ping come Browser 4">
+      <option name="closed" value="true" />
+      <created>1760995673955</created>
+      <option name="number" value="00038" />
+      <option name="presentableId" value="LOCAL-00038" />
+      <option name="project" value="LOCAL" />
+      <updated>1760995673955</updated>
+    </task>
+    <task id="LOCAL-00039" summary="Sistemo Ping come Browser 5">
+      <option name="closed" value="true" />
+      <created>1760995779280</created>
+      <option name="number" value="00039" />
+      <option name="presentableId" value="LOCAL-00039" />
+      <option name="project" value="LOCAL" />
+      <updated>1760995779280</updated>
+    </task>
+    <task id="LOCAL-00040" summary="Sistemo Ping come Browser 6">
+      <option name="closed" value="true" />
+      <created>1760995850821</created>
+      <option name="number" value="00040" />
+      <option name="presentableId" value="LOCAL-00040" />
+      <option name="project" value="LOCAL" />
+      <updated>1760995850821</updated>
+    </task>
+    <task id="LOCAL-00041" summary="Sistemo Ping come Browser 7">
+      <option name="closed" value="true" />
+      <created>1760995937610</created>
+      <option name="number" value="00041" />
+      <option name="presentableId" value="LOCAL-00041" />
+      <option name="project" value="LOCAL" />
+      <updated>1760995937610</updated>
+    </task>
+    <task id="LOCAL-00042" summary="Sistemo Ping come Browser 8">
+      <option name="closed" value="true" />
+      <created>1760996230721</created>
+      <option name="number" value="00042" />
+      <option name="presentableId" value="LOCAL-00042" />
+      <option name="project" value="LOCAL" />
+      <updated>1760996230721</updated>
+    </task>
+    <option name="localTasksCounter" value="43" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="HEAD" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Nono tentativo per app Mobile" />
+    <MESSAGE value="Decimo tentativo per app Mobile" />
+    <MESSAGE value="Undicesimo tentativo per app Mobile" />
+    <MESSAGE value="Dodicesimo tentativo per app Mobile" />
+    <MESSAGE value="Tredicesimo tentativo per app Mobile" />
+    <MESSAGE value="Quattordicesimo tentativo per app Mobile" />
+    <MESSAGE value="Cambio giorno App Mobile" />
+    <MESSAGE value="Prova Scaricare Audio" />
+    <MESSAGE value="Prova No Download" />
+    <MESSAGE value="Prova No Download 2" />
+    <MESSAGE value="Prova No Download 3" />
+    <MESSAGE value="Rimesso con il Countdown" />
+    <MESSAGE value="Aggiungo Ping" />
+    <MESSAGE value="Sistemo destinazione Ping" />
+    <MESSAGE value="Sistemo destinazione Ping 2" />
+    <MESSAGE value="Sistemo destinazione Ping 3" />
+    <MESSAGE value="Sistemo destinazione Ping 4" />
+    <MESSAGE value="Sistemo Ping come Browser" />
+    <MESSAGE value="Sistemo Ping come Browser 2" />
+    <MESSAGE value="Sistemo Ping come Browser 3" />
+    <MESSAGE value="Sistemo Ping come Browser 4" />
+    <MESSAGE value="Sistemo Ping come Browser 5" />
+    <MESSAGE value="Sistemo Ping come Browser 6" />
+    <MESSAGE value="Sistemo Ping come Browser 7" />
+    <MESSAGE value="Sistemo Ping come Browser 8" />
+    <option name="LAST_COMMIT_MESSAGE" value="Sistemo Ping come Browser 8" />
+  </component>
+</project>
