@@ -57,11 +57,11 @@ const archive: Record<string, ArchiveWork[]> = {
       slug: "alone",
       title: "Alone",
       location: "Roma, IT",
-      image: "/Sito_arte/images/alone/alone_cover_lav.webp",
+      image: `${import.meta.env.BASE_URL}images/alone/alone_cover_lav.webp`,
       alt: "Opera Intera Alone",
       homePhoto: [
         {
-          image: "/Sito_arte/images/alone/alone_cover_home.webp",
+          image: `${import.meta.env.BASE_URL}images/alone/alone_cover_home.webp`,
           alt: "Immagine evocativa"
         },
       ],
